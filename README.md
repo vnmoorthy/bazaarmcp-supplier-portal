@@ -8,13 +8,13 @@ This is the **third-party endpoint** that the BazaarMCP procurement agent discov
 
 After GitHub Pages is enabled:
 
-- **Portal:** https://amperesai.github.io/bazaarmcp-supplier-portal/
-- **Manifest:** https://amperesai.github.io/bazaarmcp-supplier-portal/.well-known/webmcp.json
+- **Portal:** https://vnmoorthy.github.io/bazaarmcp-supplier-portal/
+- **Manifest:** https://vnmoorthy.github.io/bazaarmcp-supplier-portal/.well-known/webmcp.json
 
 Verify the manifest:
 
 ```bash
-curl -s https://amperesai.github.io/bazaarmcp-supplier-portal/.well-known/webmcp.json | jq .
+curl -s https://vnmoorthy.github.io/bazaarmcp-supplier-portal/.well-known/webmcp.json | jq .
 ```
 
 ## Layout

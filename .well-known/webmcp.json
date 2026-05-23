@@ -5,7 +5,7 @@
     "name": "Apex Luxury Travel Supplier Portal",
     "id": "supplier_apex_01",
     "contact": "supplier-ops@apex-travel.example",
-    "hosted_at": "https://amperesai.github.io/bazaarmcp-supplier-portal/"
+    "hosted_at": "https://vnmoorthy.github.io/bazaarmcp-supplier-portal/"
   },
   "description": "Function-call tool surface for the Apex supplier portal. Discovered by autonomous procurement agents at /.well-known/webmcp.json.",
   "tools": [
